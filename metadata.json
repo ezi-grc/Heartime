@@ -1,0 +1,5 @@
+{
+  "name": "HeartBeat Timer",
+  "description": "A minimalist timer app with an animated heart and gradient background.",
+  "requestFramePermissions": []
+}
